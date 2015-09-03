@@ -11,6 +11,7 @@ The ply2bin software comes with the following dependencies :
 *  __libfastcal 1.3__ <[libfastcal repository](https://github.com/FoxelSA/libfastcal.git)> (provided as sub-module)
 
 * __Doxgen__ for the documentation
+* __opencv__ for image input / output 
 
 
 ## Compilation
