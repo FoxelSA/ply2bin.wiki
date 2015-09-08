@@ -20,7 +20,7 @@ where the options are
      [-y|--sy]          y-coordinate shift to get true aligned coordinates
      [-z|--sz]          z-coordinate shift to get true aligned coordinates
 
-where we assume that the ASCII pose file get the following format
+We assume that the ASCII pose file (one file per panorama) get the following format
 
       R_00  R_01  R_02
       R_10  R_11  R_12
